@@ -1,1 +1,3 @@
-# do-now-git-markdown-practice
+# do-now-git-markdown-practice 
+## My Memory At MESA 
+My Memory at **MESA** was when the whole grade went on the **bonding trip** in pocono valley, we went to the *pool*, the *zip line* , and *canoeing*. the food there ws great am yummy that i had two deals! on the way back some kids were playing music on a speaker and everone pick a song. On the bus we were alowed to use our phones so we did it was a 3-4 hour drive from there and back but it was wort it cuz we had so much fun! I can't wait for a next trip to some were new here at **MESA charter high shool**!
